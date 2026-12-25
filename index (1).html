@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="المشروع الثالث في مادة البرمجة والذكاء الاصطناعي: التسلسل الهرمي لتقنيات الذكاء الاصطناعي AI وML وDL وGenAI.">
+<meta name="theme-color" content="#07152f">
+<title>المشروع الثالث | التسلسل الهرمي لتقنيات الذكاء الاصطناعي</title>
+<style>
+:root{--bg:#07152f;--panel:#0e2142;--panel2:#132b52;--text:#eef5ff;--muted:#a9bad5;--cyan:#53d7e8;--violet:#a78bfa;--line:rgba(190,215,255,.15);--gold:#f5c96a;--green:#6ee7b7;--shadow:0 20px 55px rgba(0,0,0,.25)}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:90px}body{margin:0;background:radial-gradient(ellipse at 80% 0%,#163967 0,transparent 38%),radial-gradient(ellipse at 0% 35%,#18204c 0,transparent 30%),var(--bg);color:var(--text);font-family:Tahoma,Arial,sans-serif;line-height:1.85}
+a{color:var(--cyan);text-decoration:none}a:hover{text-decoration:underline}.wrap{width:min(1160px,92%);margin:auto}.topbar{position:sticky;top:0;z-index:20;background:rgba(7,21,47,.88);backdrop-filter:blur(16px);border-bottom:1px solid var(--line)}.nav{display:flex;align-items:center;justify-content:space-between;gap:18px;min-height:68px}.brand{font-weight:800;letter-spacing:.3px}.brand span{color:var(--cyan)}.navlinks{display:flex;gap:17px;flex-wrap:wrap;font-size:.9rem}.navlinks a{color:var(--muted)}.navlinks a:hover{color:white}.menuBtn{display:none;background:transparent;color:white;border:1px solid var(--line);border-radius:10px;padding:7px 12px}
+.hero{padding:82px 0 58px;position:relative;overflow:hidden}.heroGrid{display:grid;grid-template-columns:1.25fr .75fr;gap:35px;align-items:center}.eyebrow{display:inline-flex;gap:8px;align-items:center;color:var(--cyan);border:1px solid rgba(83,215,232,.3);background:rgba(83,215,232,.08);border-radius:999px;padding:5px 13px;font-size:.86rem}.hero h1{font-size:clamp(2rem,5vw,4rem);line-height:1.25;margin:20px 0}.hero h1 em{font-style:normal;color:var(--cyan)}.lead{color:var(--muted);font-size:1.08rem;max-width:720px}.actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:25px}.btn{display:inline-flex;align-items:center;justify-content:center;padding:11px 19px;border-radius:12px;font-weight:700;border:1px solid var(--line);cursor:pointer}.btn.primary{background:linear-gradient(110deg,#45cde2,#8b8df7);color:#07152f;border:0}.btn.ghost{color:var(--text);background:rgba(255,255,255,.04)}.heroArt{min-height:330px;display:grid;place-items:center;position:relative}.orbit{width:min(320px,78vw);aspect-ratio:1;border:1px solid rgba(83,215,232,.25);border-radius:50%;display:grid;place-items:center;position:relative;box-shadow:0 0 80px rgba(83,215,232,.08),inset 0 0 65px rgba(83,215,232,.06)}.orbit:before,.orbit:after{content:"";position:absolute;border:1px dashed rgba(167,139,250,.35);border-radius:50%;inset:12%}.orbit:after{inset:25%;border-color:rgba(83,215,232,.35)}.core{z-index:1;width:108px;height:108px;border-radius:30px;display:grid;place-items:center;text-align:center;background:linear-gradient(145deg,#55d9e8,#8b8df7);color:#07152f;font-size:1.45rem;font-weight:900;box-shadow:0 0 50px rgba(83,215,232,.25)}.orb{position:absolute;z-index:2;padding:8px 13px;border-radius:12px;background:#142c51;border:1px solid var(--line);font-weight:800;box-shadow:var(--shadow)}.orb.o1{top:7%;left:35%}.orb.o2{right:1%;top:43%}.orb.o3{bottom:7%;left:34%}.orb.o4{left:0;top:43%}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:13px;margin-top:35px}.stat{padding:14px 17px;background:rgba(255,255,255,.04);border:1px solid var(--line);border-radius:15px}.stat b{display:block;font-size:1.3rem;color:var(--cyan)}.stat small{color:var(--muted)}
+section{padding:62px 0}.sectionHead{margin-bottom:26px}.kicker{color:var(--cyan);font-weight:700;font-size:.88rem}.sectionHead h2{font-size:clamp(1.6rem,3vw,2.45rem);margin:5px 0}.sectionHead p{color:var(--muted);margin:0;max-width:800px}.panel{background:linear-gradient(145deg,rgba(19,43,82,.9),rgba(12,30,59,.92));border:1px solid var(--line);border-radius:22px;padding:24px;box-shadow:var(--shadow)}
+.research{display:grid;grid-template-columns:1fr auto;gap:22px;align-items:center}.research .tag{border:1px solid rgba(245,201,106,.35);background:rgba(245,201,106,.08);color:var(--gold);padding:8px 13px;border-radius:12px;white-space:nowrap;font-size:.85rem}
+.hierarchy{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-top:22px}.level{padding:18px 15px;border-radius:16px;border:1px solid var(--line);background:rgba(255,255,255,.035);position:relative;overflow:hidden}.level:before{content:"";position:absolute;inset:0 auto 0 0;width:4px;background:var(--accent)}.level b{font-size:1.4rem;color:var(--accent)}.level h3{margin:3px 0}.level p{margin:0;color:var(--muted);font-size:.91rem}
+.students{display:grid;grid-template-columns:repeat(2,1fr);gap:16px}.student{padding:21px;border:1px solid var(--line);border-radius:18px;background:rgba(255,255,255,.035);transition:.2s}.student:hover{transform:translateY(-3px);border-color:rgba(83,215,232,.45)}.studentTop{display:flex;justify-content:space-between;gap:12px;align-items:center}.num{width:38px;height:38px;border-radius:12px;display:grid;place-items:center;background:rgba(83,215,232,.12);color:var(--cyan);font-weight:900}.student h3{margin:0;font-size:1.08rem}.student small{color:var(--muted)}.student p{color:var(--muted);margin:12px 0}.student .topic{display:inline-block;color:var(--gold);font-size:.82rem;border:1px solid rgba(245,201,106,.25);padding:3px 9px;border-radius:999px}
+.contentGrid{display:grid;grid-template-columns:repeat(2,1fr);gap:16px}.contentCard{border:1px solid var(--line);background:rgba(255,255,255,.035);border-radius:18px;padding:22px}.contentCard h3{margin-top:0}.contentCard p,.contentCard li{color:var(--muted)}.contentCard ul{padding-right:20px}.flow{display:flex;align-items:center;justify-content:center;gap:8px;flex-wrap:wrap;margin:22px 0}.flow span{padding:10px 15px;border-radius:11px;background:rgba(83,215,232,.1);border:1px solid rgba(83,215,232,.25);font-weight:700}.flow i{color:var(--gold);font-style:normal}
+.tableWrap{overflow-x:auto;border:1px solid var(--line);border-radius:15px}table{border-collapse:collapse;width:100%;min-width:620px;background:rgba(255,255,255,.025)}th,td{padding:13px 15px;text-align:right;border-bottom:1px solid var(--line)}th{background:rgba(83,215,232,.1);color:var(--cyan)}td{color:var(--muted)}tr:last-child td{border-bottom:0}
+.callout{border-right:4px solid var(--gold);background:rgba(245,201,106,.07);padding:15px 18px;border-radius:12px;color:#f5e7c1;margin:18px 0}
+.steps{counter-reset:step;display:grid;gap:12px}.step{counter-increment:step;display:grid;grid-template-columns:42px 1fr;gap:12px;align-items:start}.step:before{content:counter(step);width:36px;height:36px;border-radius:12px;background:rgba(83,215,232,.12);color:var(--cyan);display:grid;place-items:center;font-weight:900}.step p{margin:0;color:var(--muted)}
+.quiz{display:grid;gap:15px}.q{padding:17px;border:1px solid var(--line);border-radius:15px;background:rgba(255,255,255,.03)}.q h4{margin:0 0 10px}.option{display:block;margin:7px 0;color:var(--muted);cursor:pointer}.option input{accent-color:#53d7e8;margin-left:7px}.feedback{margin-top:8px;font-weight:700;min-height:25px}.sourceList{display:grid;gap:11px}.source{padding:13px 15px;border:1px solid var(--line);border-radius:12px;background:rgba(255,255,255,.025)}.source small{display:block;color:var(--muted)}
+footer{padding:30px 0 45px;border-top:1px solid var(--line);color:var(--muted);text-align:center}.backTop{position:fixed;bottom:18px;left:18px;border:1px solid var(--line);background:#17345d;color:white;width:43px;height:43px;border-radius:13px;cursor:pointer;display:none}
+@media(max-width:800px){.heroGrid{grid-template-columns:1fr}.heroArt{min-height:280px}.hierarchy{grid-template-columns:repeat(2,1fr)}.students,.contentGrid{grid-template-columns:1fr}.research{grid-template-columns:1fr}.research .tag{justify-self:start}.navlinks{display:none;position:absolute;top:68px;right:0;left:0;padding:15px 4%;background:#0a1b38;border-bottom:1px solid var(--line)}.navlinks.open{display:grid}.menuBtn{display:block}.stats{grid-template-columns:1fr 1fr}}
+@media(max-width:460px){.hero{padding-top:55px}.stats{grid-template-columns:1fr}.hierarchy{grid-template-columns:1fr}.panel{padding:18px}.orb{font-size:.85rem}.orbit{width:260px}}
+</style>
+</head>
+<body>
+<header class="topbar"><div class="wrap nav">
+  <div class="brand">مشروع <span>AI</span> الثالث</div>
+  <button class="menuBtn" id="menuBtn" aria-label="فتح القائمة">القائمة ☰</button>
+  <nav class="navlinks" id="navlinks">
+    <a href="#home">الرئيسية</a><a href="#question">سؤال البحث</a><a href="#map">التسلسل الهرمي</a><a href="#team">فريق العمل</a><a href="#topics">المحتوى</a><a href="#quiz">اختبر نفسك</a><a href="#sources">المراجع</a>
+  </nav>
+</div></header>
+<main>
+<section class="hero" id="home"><div class="wrap heroGrid">
+  <div>
+    <span class="eyebrow">مادة البرمجة والذكاء الاصطناعي · 2026 / 2027</span>
+    <h1>من القواعد إلى التعلّم:<br><em>التسلسل الهرمي</em> لتقنيات الذكاء الاصطناعي</h1>
+    <p class="lead">رحلة مبسطة لفهم العلاقة بين الذكاء الاصطناعي، والتعلم الآلي، والتعلم العميق، والذكاء الاصطناعي التوليدي، من خلال مثال عملي: تصنيف رسائل البريد الإلكتروني المزعجة.</p>
+    <div class="actions"><a class="btn primary" href="#question">ابدأ استكشاف المشروع ←</a><a class="btn ghost" href="#team">تعرّف على فريق العمل</a></div>
+    <div class="stats"><div class="stat"><b>5</b><small>طلاب في فريق المشروع</small></div><div class="stat"><b>4</b><small>تقنيات مترابطة</small></div><div class="stat"><b>1</b><small>مشكلة تطبيقية مشتركة</small></div></div>
+  </div>
+  <div class="heroArt" aria-label="رسم توضيحي لتقنيات الذكاء الاصطناعي"><div class="orbit"><div class="core">AI</div><span class="orb o1">ML</span><span class="orb o2">DL</span><span class="orb o3">GenAI</span><span class="orb o4">DATA</span></div></div>
+</div></section>
+<section id="question"><div class="wrap">
+  <div class="sectionHead"><span class="kicker">01 · نقطة البداية</span><h2>سؤال البحث الرئيسي</h2><p>المشكلة التي يربط بها الفريق جميع أجزاء المشروع.</p></div>
+  <div class="panel research"><div><h3>إلى أي مدى يختلف دور المبرمج في كتابة القواعد صراحةً (البرمجة التقليدية) عن دوره في تدريب نموذج تعلم آلي عند حل المشكلة نفسها، مثل تصنيف رسائل البريد الإلكتروني المزعجة؟</h3><p class="lead">سنقارن بين طريقتين: أن يكتب المبرمج القواعد بنفسه، أو يجهّز البيانات ويدرّب نموذجًا ليتعلم الأنماط منها.</p></div><div class="tag">المشروع الثالث · PBL</div></div>
+</div></section>
+<section id="map"><div class="wrap">
+  <div class="sectionHead"><span class="kicker">02 · خريطة المفاهيم</span><h2>كيف ترتبط التقنيات الأربع؟</h2><p>الذكاء الاصطناعي هو المجال الأوسع. التعلم الآلي فرع منه، والتعلم العميق فرع من التعلم الآلي. أما الذكاء التوليدي فهو نوع من الأنظمة التي تنشئ محتوى جديدًا، وغالبًا ما يعتمد على نماذج التعلم العميق.</p></div>
+  <div class="hierarchy">
+    <article class="level" style="--accent:#53d7e8"><b>AI</b><h3>الذكاء الاصطناعي</h3><p>المجال العام لبناء أنظمة تنفذ مهامًا تتطلب عادةً قدرات مثل التعلّم أو الاستدلال أو اتخاذ القرار.</p></article>
+    <article class="level" style="--accent:#a78bfa"><b>ML</b><h3>التعلم الآلي</h3><p>فرع من AI يتعلم فيه النموذج أنماطًا من البيانات ليصنّف أو يتنبأ دون كتابة قاعدة منفصلة لكل حالة.</p></article>
+    <article class="level" style="--accent:#f5c96a"><b>DL</b><h3>التعلم العميق</h3><p>فرع من ML يستخدم شبكات عصبية متعددة الطبقات لاكتشاف أنماط أكثر تعقيدًا.</p></article>
+    <article class="level" style="--accent:#6ee7b7"><b>GenAI</b><h3>الذكاء التوليدي</h3><p>أنظمة تنتج محتوى جديدًا مثل النصوص أو الصور أو الصوت استجابةً لمدخلات المستخدم.</p></article>
+  </div>
+  <div class="callout">تنبيه علمي: لا تعني هذه الخريطة أن كل نظام ذكاء اصطناعي توليدي، أو أن كل تعلم آلي تعلم عميق. إنها علاقة احتواء وتخصص، وليست أسماء مترادفة.</div>
+</div></section>
+<section id="team"><div class="wrap">
+  <div class="sectionHead"><span class="kicker">03 · فريق العمل</span><h2>الطلاب وتوزيع المهام</h2><p>تم ترتيب الطلاب وفق ترتيب الأسماء الذي حدده الفريق، وربط كل طالب بمهمة من مهام المشروع.</p></div>
+  <div class="students">
+    <article class="student"><div class="studentTop"><div class="num">1</div><span class="topic">AI · البرمجة التقليدية</span></div><h3>معاذ سعد مصطفى حافظ سليمان الجندي</h3><small>الطالب الأول</small><p>شرح مفهوم الذكاء الاصطناعي، وكيف يحل المبرمج مشكلة تصنيف البريد المزعج باستخدام قواعد صريحة، مع توضيح خطوات الحل ومهام المبرمج.</p></article>
+    <article class="student"><div class="studentTop"><div class="num">2</div><span class="topic">ML · التعلم الآلي</span></div><h3>محمود حسين مصطفى حافظ</h3><small>الطالب الثاني</small><p>شرح التعلم الآلي والتعلم بإشراف، ودور المبرمج في جمع بيانات البريد المزعج وتسميتها وتدريب النموذج واختباره.</p></article>
+    <article class="student"><div class="studentTop"><div class="num">3</div><span class="topic">DL · الشبكات العصبية</span></div><h3>يوسف أحمد فرج</h3><small>الطالب الثالث</small><p>شرح الشبكات العصبية الاصطناعية في التعلم العميق، وحدود تشبيهها بالدماغ البشري، ودور المبرمج في تصميمها وتدريبها.</p></article>
+    <article class="student"><div class="studentTop"><div class="num">4</div><span class="topic">مقارنة وتقييم</span></div><h3>محمد أحمد درويش</h3><small>الطالب الرابع</small><p>مقارنة دور المبرمج في البرمجة التقليدية والتعلم الآلي من حيث الجهد والبيانات والدقة وقابلية التفسير.</p></article>
+    <article class="student"><div class="studentTop"><div class="num">5</div><span class="topic">GenAI · التحقق من المخرجات</span></div><h3>محمد سامح الشاذلي</h3><small>الطالب الخامس</small><p>تقييم تغير دور المبرمج في عصر الذكاء الاصطناعي التوليدي، وشرح الهلوسة وطرق التحقق من صحة المخرجات.</p></article>
+  </div>
+</div></section>
+<section id="topics"><div class="wrap">
+  <div class="sectionHead"><span class="kicker">04 · شرح المشروع</span><h2>من القواعد المكتوبة إلى النموذج المتعلّم</h2><p>مثال البريد المزعج يساعدنا على رؤية الفرق العملي بين الطريقتين.</p></div>
+  <div class="contentGrid">
+    <article class="contentCard"><h3>أولًا: البرمجة التقليدية (قواعد صريحة)</h3><p>يحدد المبرمج قواعد واضحة مسبقًا، ثم يفحص البرنامج الرسالة وفق هذه القواعد. مثال تعليمي: إذا احتوت الرسالة على كلمات أو روابط مشبوهة محددة، فقد تُصنّف للمراجعة.</p><ul><li>فهم المشكلة وتحديد شروط التصنيف.</li><li>كتابة القواعد وتحويلها إلى تعليمات برمجية.</li><li>اختبار الحالات وتعديل القواعد عند ظهور حالات جديدة.</li></ul><div class="flow"><span>رسالة</span><i>←</i><span>قواعد مكتوبة</span><i>←</i><span>قرار</span></div><p><b>نقطة القوة:</b> القواعد واضحة ويمكن تتبع سبب القرار. <b>التحدي:</b> قد تفشل القواعد مع أساليب جديدة أو رسائل لا تطابق الشروط المحددة.</p></article>
+    <article class="contentCard"><h3>ثانيًا: التعلم الآلي (ML)</h3><p>بدل كتابة كل قاعدة يدويًا، يجهّز المبرمج أمثلة سابقة من الرسائل، ويضيف لكل رسالة تصنيفًا صحيحًا مثل «مزعجة» أو «عادية». يتعلم النموذج أنماطًا تساعده على تصنيف رسائل جديدة.</p><ul><li>جمع بيانات مناسبة ومتنوعة.</li><li>تسمية الرسائل بتصنيفات صحيحة.</li><li>تقسيم البيانات للتدريب والاختبار.</li><li>تدريب النموذج وقياس أدائه وتحسينه.</li></ul><div class="flow"><span>بيانات معنونة</span><i>←</i><span>تدريب</span><i>←</i><span>اختبار</span><i>←</i><span>تصنيف</span></div><p><b>نقطة القوة:</b> يستطيع تعلّم أنماط لا يكتبها المبرمج كقواعد منفصلة. <b>التحدي:</b> يتأثر بجودة البيانات وتمثيلها للحالات الواقعية.</p></article>
+    <article class="contentCard"><h3>ثالثًا: التعلم العميق (DL)</h3><p>هو نوع من التعلم الآلي يستخدم شبكات عصبية ذات طبقات متعددة. تعالج الطبقات المدخلات تدريجيًا، وتتعلم أوزانًا تساعد الشبكة على التقاط أنماط معقدة.</p><ul><li>طبقة إدخال تستقبل البيانات.</li><li>طبقات مخفية تعالج الأنماط.</li><li>طبقة إخراج تنتج التنبؤ أو التصنيف.</li></ul><div class="flow"><span>إدخال</span><i>←</i><span>طبقات مخفية</span><i>←</i><span>إخراج</span></div><p>تشبيه الشبكات العصبية بالدماغ البشري محدود؛ فهي نماذج رياضية حاسوبية وليست دماغًا بشريًا مصغرًا.</p></article>
+    <article class="contentCard"><h3>رابعًا: الذكاء الاصطناعي التوليدي (GenAI)</h3><p>يمكن للنماذج التوليدية إنتاج نصوص أو صور أو أنواع أخرى من المحتوى. لذلك قد يساعد المبرمج في كتابة الشيفرة وشرحها أو اقتراح حلول، لكنه يظل مسؤولًا عن مراجعة الناتج واختباره.</p><ul><li>صياغة طلب واضح وتحديد المطلوب.</li><li>مراجعة الشيفرة أو المعلومات الناتجة.</li><li>تشغيل الاختبارات والتحقق من المصادر.</li><li>عدم إدخال بيانات سرية في أدوات غير معتمدة.</li></ul><div class="callout">الهلوسة: قد ينتج النظام معلومة خاطئة أو مرجعًا غير موجود بصياغة تبدو واثقة. الثقة في أسلوب الإجابة لا تثبت صحتها.</div></article>
+  </div>
+</div></section>
+<section id="compare"><div class="wrap">
+  <div class="sectionHead"><span class="kicker">05 · المقارنة</span><h2>ما الذي يتغير في دور المبرمج؟</h2><p>لا تختفي مهمة البرمجة في التعلم الآلي؛ بل يتغير جزء من العمل من كتابة قواعد تفصيلية إلى إعداد البيانات وتدريب النموذج وتقييمه.</p></div>
+  <div class="tableWrap"><table><thead><tr><th>وجه المقارنة</th><th>البرمجة التقليدية</th><th>التعلم الآلي</th></tr></thead><tbody>
+  <tr><td>مصدر القرار</td><td>قواعد يكتبها المبرمج صراحةً</td><td>أنماط يتعلمها النموذج من البيانات</td></tr>
+  <tr><td>مدخلات العمل</td><td>شروط وتعليمات وقواعد</td><td>بيانات وأمثلة، وغالبًا تسميات في التعلم بإشراف</td></tr>
+  <tr><td>مهمة المبرمج</td><td>تحليل المشكلة وكتابة القواعد واختبارها</td><td>إعداد البيانات واختيار النموذج وتدريبه وتقييمه</td></tr>
+  <tr><td>التعامل مع الحالات الجديدة</td><td>إضافة أو تعديل القواعد</td><td>اختبار قدرة النموذج على التعميم، وقد يلزم تحديث البيانات أو التدريب</td></tr>
+  <tr><td>قابلية التفسير</td><td>يمكن تتبع القاعدة التي أدت للقرار غالبًا</td><td>قد يكون تفسير قرار النموذج أصعب، حسب نوع النموذج</td></tr>
+  </tbody></table></div>
+  <div class="callout">لا توجد طريقة أفضل في كل الحالات. إذا كانت القواعد ثابتة وواضحة فقد تكون البرمجة التقليدية مناسبة. وإذا كانت الأنماط كثيرة ومتغيرة وتتوفر بيانات جيدة، فقد يكون التعلم الآلي خيارًا مناسبًا.</div>
+</div></section>
+<section id="hallucination"><div class="wrap">
+  <div class="sectionHead"><span class="kicker">06 · التفكير النقدي</span><h2>الهلوسة: لماذا يجب أن نتحقق؟</h2><p>قد يولّد النظام إجابة تبدو منطقية لكنها غير دقيقة، أو يذكر مصدرًا لا يدعم الادعاء. لذلك لا ينبغي اعتماد المخرجات دون فحص.</p></div>
+  <div class="panel"><div class="steps">
+    <div class="step"><p><b>افصل الادعاءات:</b> حوّل الإجابة إلى نقاط محددة يمكن التحقق من كل واحدة منها.</p></div>
+    <div class="step"><p><b>افحص المصدر:</b> افتح المرجع بنفسك وتأكد من وجوده ومن أنه يقول فعلًا ما تنسبه إليه الإجابة.</p></div>
+    <div class="step"><p><b>قارن بمصدر مستقل:</b> لا تعتمد على تكرار الإجابة نفسها؛ ابحث عن تأكيد من مصدر موثوق آخر.</p></div>
+    <div class="step"><p><b>اختبر الشيفرة:</b> شغّلها في بيئة آمنة، وراجع النتائج والحالات الطرفية والأخطاء.</p></div>
+    <div class="step"><p><b>وثّق التصحيح:</b> سجّل ما كان غير دقيق، وما المصدر الذي صححه، وما التعديل الذي أجريته.</p></div>
+  </div></div>
+</div></section>
+<section id="conclusion"><div class="wrap">
+  <div class="sectionHead"><span class="kicker">07 · الخلاصة</span><h2>ماذا تعلمنا من المشروع؟</h2></div>
+  <div class="panel"><p class="lead">توضح المقارنة أن دور المبرمج يتطور مع تطور تقنيات الذكاء الاصطناعي. في البرمجة التقليدية يكتب المبرمج القواعد التي توجه القرار، بينما في التعلم الآلي يجهّز البيانات ويختار النموذج ويدرّبه ويختبره. ويستخدم التعلم العميق شبكات عصبية متعددة الطبقات، بينما يستطيع الذكاء الاصطناعي التوليدي إنشاء محتوى جديد.</p><p class="lead">ومع اختلاف الأدوات، تظل مسؤولية المبرمج أساسية: فهم المشكلة، اختيار الأسلوب المناسب، اختبار النتائج، والانتباه إلى جودة البيانات وصحة المخرجات.</p></div>
+</div></section>
+<section id="quiz"><div class="wrap">
+  <div class="sectionHead"><span class="kicker">08 · تفاعل ومراجعة</span><h2>اختبر فهمك</h2><p>اختر الإجابة الصحيحة ثم اضغط «صحّح الإجابات».</p></div>
+  <div class="panel quiz" id="quizBox">
+    <div class="q" data-answer="b"><h4>1. ما المجال الأوسع بين المصطلحات التالية؟</h4><label class="option"><input type="radio" name="q1" value="a"> التعلم العميق DL</label><label class="option"><input type="radio" name="q1" value="b"> الذكاء الاصطناعي AI</label><label class="option"><input type="radio" name="q1" value="c"> التعلم الآلي ML</label><div class="feedback"></div></div>
+    <div class="q" data-answer="a"><h4>2. في التعلم الآلي بإشراف، ماذا تعني تسمية البيانات؟</h4><label class="option"><input type="radio" name="q2" value="a"> إرفاق التصنيف الصحيح بكل مثال تدريبي</label><label class="option"><input type="radio" name="q2" value="b"> حذف جميع الأمثلة غير المتشابهة</label><label class="option"><input type="radio" name="q2" value="c"> كتابة النتيجة النهائية يدويًا لكل رسالة جديدة</label><div class="feedback"></div></div>
+    <div class="q" data-answer="c"><h4>3. ما الذي يميز التعلم العميق؟</h4><label class="option"><input type="radio" name="q3" value="a"> الاعتماد على قاعدة واحدة ثابتة</label><label class="option"><input type="radio" name="q3" value="b"> عدم استخدام البيانات</label><label class="option"><input type="radio" name="q3" value="c"> استخدام شبكات عصبية متعددة الطبقات</label><div class="feedback"></div></div>
+    <div class="q" data-answer="b"><h4>4. ما التصرف الصحيح عند الحصول على معلومة من أداة توليدية؟</h4><label class="option"><input type="radio" name="q4" value="a"> قبولها لأنها مكتوبة بثقة</label><label class="option"><input type="radio" name="q4" value="b"> التحقق من الادعاء والمصدر بصورة مستقلة</label><label class="option"><input type="radio" name="q4" value="c"> اعتبار كل المراجع المذكورة صحيحة تلقائيًا</label><div class="feedback"></div></div>
+    <button class="btn primary" id="gradeBtn" type="button">صحّح الإجابات</button><div id="score" class="feedback" aria-live="polite"></div>
+  </div>
+</div></section>
+<section id="sources"><div class="wrap">
+  <div class="sectionHead"><span class="kicker">09 · التوثيق</span><h2>المصادر والمراجع</h2><p>اعتمد إعداد الشرح على إطار المشروع المرفق ومراجع تعليمية وتقنية موثوقة. يُفضّل فتح المصدر الأصلي عند نقل أي معلومة أو رقم.</p></div>
+  <div class="sourceList">
+    <div class="source"><b>وزارة التربية والتعليم المصرية</b><small>الإطار التشغيلي والتنفيذي للمشروعات البحثية والتعلم القائم على المشروعات (PBL)، مادة البرمجة والذكاء الاصطناعي، الصف الثاني بكالوريا 2026/2027، المشروع الثالث، الصفحتان 6–7.</small></div>
+    <div class="source"><b><a href="https://cloud.google.com/discover/deep-learning-vs-machine-learning" target="_blank" rel="noopener">Google Cloud — Deep learning vs. machine learning vs. AI</a></b><small>شرح العلاقة بين AI وML وDL والفروق الأساسية بينها.</small></div>
+    <div class="source"><b><a href="https://www.ibm.com/think/topics/artificial-intelligence" target="_blank" rel="noopener">IBM — What is Artificial Intelligence (AI)?</a></b><small>مفاهيم الذكاء الاصطناعي والتعلم الآلي والتعلم العميق والذكاء التوليدي.</small></div>
+    <div class="source"><b><a href="https://www.nist.gov/publications/artificial-intelligence-risk-management-framework-generative-artificial-intelligence" target="_blank" rel="noopener">NIST — Artificial Intelligence Risk Management Framework: Generative AI Profile</a></b><small>مخاطر المعلومات الخاطئة المولدة والتحقق من المصادر والمخرجات.</small></div>
+  </div>
+</div></section>
+</main>
+<footer><div class="wrap"><b>المشروع الثالث — البرمجة والذكاء الاصطناعي</b><br>مدرسة محلة دمنة الثانوية المشتركة · الصف الثاني بكالوريا 2026/2027<br>إشراف الأستاذ رشاد<br><small>إعداد فريق الطلاب الخمسة · هذا الموقع مادة تعليمية للمشروع.</small></div></footer>
+<button class="backTop" id="backTop" aria-label="العودة للأعلى">↑</button>
+<script>
+const menuBtn=document.getElementById('menuBtn'),nav=document.getElementById('navlinks');
+menuBtn.addEventListener('click',()=>nav.classList.toggle('open'));
+nav.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>nav.classList.remove('open')));
+const back=document.getElementById('backTop');
+window.addEventListener('scroll',()=>{back.style.display=window.scrollY>450?'block':'none'});
+back.addEventListener('click',()=>window.scrollTo({top:0,behavior:'smooth'}));
+document.getElementById('gradeBtn').addEventListener('click',()=>{
+ let score=0,answered=0;
+ document.querySelectorAll('.q').forEach((q,i)=>{
+  const chosen=q.querySelector('input:checked'),fb=q.querySelector('.feedback');
+  if(!chosen){fb.textContent='لم تختر إجابة بعد.';fb.style.color='#f5c96a';return}
+  answered++;
+  if(chosen.value===q.dataset.answer){score++;fb.textContent='إجابة صحيحة ✓';fb.style.color='#6ee7b7'}
+  else{fb.textContent='ليست الإجابة الصحيحة. راجع الشرح وحاول مرة أخرى.';fb.style.color='#ff9c9c'}
+ });
+ document.getElementById('score').textContent=`نتيجتك: ${score} من 4 — أجبت عن ${answered} أسئلة.`;
+});
+</script>
+</body>
+</html>
